@@ -71,6 +71,7 @@ A circuit that amplifies that amplifies the difference between two input signals
 <img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/9a1a005e-447f-498f-b473-ebf591512669" />
 
 ### PRACTICAL GRAPH
+<img width="837" height="1280" alt="image" src="https://github.com/user-attachments/assets/7a719554-48bc-4eae-a73e-9265e7928475" />
 
 ### CIRCUIT DIAGRAM
 
