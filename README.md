@@ -34,11 +34,11 @@ A circuit that amplifies that amplifies the difference between two input signals
 <img width="585" height="360" alt="image" src="https://github.com/user-attachments/assets/3cc336e5-ae5b-4863-b1e7-b37fdacffe09" />
 
 ### PRACTICAL GRAPH
+<img width="1224" height="1023" alt="image" src="https://github.com/user-attachments/assets/9dabaa1a-d851-466a-8b27-7083d5366308" />
 
 ### CIRCUIT DIAGRAM
 
 ### INVERING AMPLIFIER
-
 
 <img width="684" height="390" alt="image" src="https://github.com/user-attachments/assets/84b7312f-21eb-4ea4-be4b-45ee9af758fc" />
 
@@ -53,6 +53,8 @@ A circuit that amplifies that amplifies the difference between two input signals
 <img width="667" height="445" alt="image" src="https://github.com/user-attachments/assets/12729150-ffab-409c-ac6c-c1992b42b9c4" />
 
 ### PRACTICAL GRAPH
+
+<img width="1280" height="1059" alt="image" src="https://github.com/user-attachments/assets/b7662b20-eed8-4222-80ea-2414ef925421" />
 
 ### CIRCUIT DIAGRAM
 
