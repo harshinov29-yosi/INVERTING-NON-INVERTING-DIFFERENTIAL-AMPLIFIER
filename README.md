@@ -37,6 +37,7 @@ A circuit that amplifies that amplifies the difference between two input signals
 <img width="1224" height="1023" alt="image" src="https://github.com/user-attachments/assets/9dabaa1a-d851-466a-8b27-7083d5366308" />
 
 ### CIRCUIT DIAGRAM
+<img width="1280" height="1204" alt="image" src="https://github.com/user-attachments/assets/340b60f0-ffe0-4849-96e5-af4e5320a783" />
 
 ### INVERING AMPLIFIER
 
@@ -57,6 +58,7 @@ A circuit that amplifies that amplifies the difference between two input signals
 <img width="1280" height="1059" alt="image" src="https://github.com/user-attachments/assets/b7662b20-eed8-4222-80ea-2414ef925421" />
 
 ### CIRCUIT DIAGRAM
+<img width="1172" height="1257" alt="image" src="https://github.com/user-attachments/assets/0e179974-bd2b-4e06-a72b-06552be87848" />
 
 ### NON-INVERING AMPLIFIER
 
@@ -74,6 +76,7 @@ A circuit that amplifies that amplifies the difference between two input signals
 <img width="837" height="1280" alt="image" src="https://github.com/user-attachments/assets/7a719554-48bc-4eae-a73e-9265e7928475" />
 
 ### CIRCUIT DIAGRAM
+<img width="1157" height="1280" alt="image" src="https://github.com/user-attachments/assets/e09bd6f1-32cf-4b54-9786-bb4b7c5e5aab" />
 
 ### DIFFERENTIAL  AMPLIFIER
 
