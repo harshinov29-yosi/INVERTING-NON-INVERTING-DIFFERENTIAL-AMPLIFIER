@@ -44,10 +44,9 @@ A circuit that amplifies that amplifies the difference between two input signals
 
 ### TABULATION
 | S.No | Vin (volts) | Time (ms) | Vo (Theoretical) [V] | Vo (Practical) [V] |
-|------|-------------|-----------|-----------------------|---------------------|
-| 1    |             |           |                       |                     |
-| 2    |             |           |                       |                     |
-| 3    |             |           |                       |                     |
+|------|--------------|------------|-----------------------|---------------------|
+| 1    |     540      |   0.30     |         5.4           |        4.1          |
+| 2    |     940      |   0.30     |         9.4           |        9.0          |
 
 
 # MODEL GRAPH
@@ -64,9 +63,7 @@ A circuit that amplifies that amplifies the difference between two input signals
 ### TABULATION
 | S.No | Vin (volts) | Time (ms) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
-| 1    |             |           |                       |                     |
-| 2    |             |           |                       |                     |
-| 3    |             |           |                       |                     |
+| 1    |     960     |   0.303   |         10.56         |        13.90        |
 
 # MODEL GRAPH
 <img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/9a1a005e-447f-498f-b473-ebf591512669" />
@@ -82,9 +79,8 @@ A circuit that amplifies that amplifies the difference between two input signals
 ### TABULATION
 | S.No | V1 (volts) | V2 (volts) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
-| 1    |             |           |                       |                     |
-| 2    |             |           |                       |                     |
-| 3    |             |           |                       |                     |
+| 1    |     3.8     |    6.6    |          2.8          |        2.52         |
+| 2    |     4.5     |    8.2    |          3.7          |        3.7          |
 
 
 ### PROCEDURE:
